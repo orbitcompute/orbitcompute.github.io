@@ -124,6 +124,6 @@ To be announced.
 
 For any enquiry regarding OrbitCompute 2027, please contact the Workshop Co-Chairs:
 
-- **Mark Adrian Gambito** — [mgambito@unime.it](mailto:mgambito@unime.it)
-- **Kanaka Sai Jagarlamudi** — [K.Jagarlamudi@westernsydney.edu.au](mailto:K.Jagarlamudi@westernsydney.edu.au)
-- **Nan Yang** — [N.Yang@westernsydney.edu.au](mailto:N.Yang@westernsydney.edu.au)
+- **Mark Adrian Gambito**, University of Messina, Italy — [mgambito@unime.it](mailto:mgambito@unime.it)
+- **Kanaka Sai Jagarlamudi**, Western Sydney University, Australia — [K.Jagarlamudi@westernsydney.edu.au](mailto:K.Jagarlamudi@westernsydney.edu.au)
+- **Nan Yang**, Western Sydney University, Australia — [N.Yang@westernsydney.edu.au](mailto:N.Yang@westernsydney.edu.au)
