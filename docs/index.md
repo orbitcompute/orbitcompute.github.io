@@ -55,7 +55,7 @@ All deadlines are Anywhere on Earth (AoE).
 - **Camera-ready paper due:** March 16, 2027
 - **Workshop date:** May 24, 2027
 
-<!-- - [Submission link](https://easychair.org/conferences/?conf=...) -->
+- **Submission site:** [EasyChair](https://easychair.org/conferences/?conf=ieeeccgrid2027worksh)
 
 ---
 
@@ -65,7 +65,16 @@ Authors are invited to submit original research, systems, experience, and positi
 
 Each paper will receive at least two independent reviews from members of the Program Committee. Submitted work must be original and must not be under review at any other venue.
 
-The submission link will be announced soon.
+Papers must be submitted through **EasyChair**:
+
+[Submit your paper](https://easychair.org/conferences/?conf=ieeeccgrid2027worksh){ .md-button .md-button--primary }
+
+1. Open the submission page and log in (or create an EasyChair account).
+2. Click **New Submission**.
+3. Select the track **The First International Workshop on Orbital Computing and Distributed Intelligence across Space, Air and Ground**.
+4. Complete the form and upload your paper in PDF format.
+
+The submission system is shared by all IEEE CCGrid 2027 workshops, so please make sure to select the OrbitCompute track.
 
 ---
 
@@ -105,7 +114,7 @@ OrbitCompute 2027 is planned as a **half-day workshop**. The detailed programme 
 
 ### Program Committee
 
-To be announced.
+- **Shrey Bipinkumar Shah**, University of Southern California & NVIDIA
 
 <!-- Candidates from the proposal: NOT yet contacted, uncomment only after they accept.
 - **Petar Popovski**, Aalborg University, Denmark
