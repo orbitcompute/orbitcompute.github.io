@@ -61,11 +61,13 @@ All deadlines are Anywhere on Earth (AoE).
 
 ## Submission Guidelines
 
-Authors are invited to submit original research, systems, experience, and position papers. Papers must be submitted in PDF format. **The final page limit, paper template, and review model will follow the CCGrid 2027 workshop instructions.**
+Authors are invited to submit original research, systems, experience, and position papers.
 
-Each paper will receive at least two independent reviews from members of the Program Committee. Submitted work must be original and must not be under review at any other venue.
+Papers must be submitted electronically through EasyChair, in PDF format, using the [IEEE conference proceedings template](https://www.ieee.org/conferences/publishing/templates). Submissions must not exceed **8 pages, including references**, and must present original, unpublished work not under review elsewhere.
 
-Papers must be submitted through **EasyChair**:
+Each paper will receive at least two independent reviews from members of the Program Committee.
+
+To submit your paper, use the button below to open EasyChair and follow these steps:
 
 [Submit your paper](https://easychair.org/conferences/?conf=ieeeccgrid2027worksh){ .md-button .md-button--primary }
 
