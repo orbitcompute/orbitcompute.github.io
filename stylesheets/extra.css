@@ -130,3 +130,33 @@
   color: var(--md-default-fg-color--light);
   margin: 0;
 }
+
+
+/* ---- Submission bar (below the banner) ---- */
+.submission-bar {
+  display: block;
+  width: 100%;
+  padding: 0.6rem 1rem;
+  text-align: center;
+  font-size: clamp(0.75rem, 3vw, 1.05rem);
+  font-weight: 700;
+  color: #fff;
+  background: #215F9A;
+  text-decoration: none;
+  animation: submission-pulse 2s ease-in-out infinite;
+}
+
+.submission-bar:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+@keyframes submission-pulse {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.55; }
+}
+
+/* Respect users who disable animations */
+@media (prefers-reduced-motion: reduce) {
+  .submission-bar { animation: none; }
+}
